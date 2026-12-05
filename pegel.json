@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:04:46.652621+00:00",
+  "updated_at": "2026-12-05T22:54:03.281885+00:00",
   "rivers": [
     {
       "river": "Agger",
@@ -808,7 +808,7 @@
       "station": "Friedrichsthal",
       "status": "danger",
       "label": "⛔ Gefährlich (Hochwasser)",
-      "current": 520.0,
+      "current": 513.0,
       "min": 55.0,
       "ideal_min": 55.0,
       "ideal_max": 88.0,
