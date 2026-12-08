@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-08T05",
-  "updatedAt": "2026-12-08T05:30:08.997945+00:00",
+  "version": "2026-12-08T16",
+  "updatedAt": "2026-12-08T16:21:29.658579+00:00",
   "label": "NRW Befahrbarkeit (rules.json + LHP + OpenHygon + PEGELONLINE)",
   "dataUrl": "https://raw.githubusercontent.com/3ddruck12/flowtrail-pegel/main/pegel.json"
 }
