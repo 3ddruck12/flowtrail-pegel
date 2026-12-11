@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:39:34.332904+00:00",
+  "updated_at": "2026-12-11T08:17:43.640769+00:00",
   "rivers": [
     {
       "river": "Agger",
@@ -20,7 +20,7 @@
     {
       "river": "Alme",
       "station_count": 1,
-      "best_status": "too_low",
+      "best_status": "high",
       "stations": [
         "Weine"
       ]
@@ -28,7 +28,7 @@
     {
       "river": "Bröl",
       "station_count": 1,
-      "best_status": "too_low",
+      "best_status": "high",
       "stations": [
         "Broeleck"
       ]
@@ -36,7 +36,7 @@
     {
       "river": "Dhünn",
       "station_count": 1,
-      "best_status": "too_low",
+      "best_status": "high",
       "stations": [
         "Manfort"
       ]
@@ -100,7 +100,7 @@
     {
       "river": "Lenne",
       "station_count": 2,
-      "best_status": "too_low",
+      "best_status": "danger",
       "stations": [
         "Altena",
         "Kickenbach"
@@ -167,7 +167,7 @@
     {
       "river": "Sieg",
       "station_count": 2,
-      "best_status": "high",
+      "best_status": "danger",
       "stations": [
         "Betzdorf",
         "Eitorf"
@@ -176,7 +176,7 @@
     {
       "river": "Sülz",
       "station_count": 1,
-      "best_status": "high",
+      "best_status": "danger",
       "stations": [
         "Hoffnungsthal"
       ]
@@ -266,9 +266,9 @@
     {
       "river": "Alme",
       "station": "Weine",
-      "status": "too_low",
-      "label": "❌ Zu wenig Wasser",
-      "current": 48.6,
+      "status": "high",
+      "label": "⚠️ Hoher Pegel",
+      "current": 59.6,
       "min": 55.0,
       "ideal_min": 55.0,
       "ideal_max": 88.0,
@@ -286,9 +286,9 @@
     {
       "river": "Bröl",
       "station": "Broeleck",
-      "status": "too_low",
-      "label": "❌ Zu wenig Wasser",
-      "current": 28.8,
+      "status": "high",
+      "label": "⚠️ Hoher Pegel",
+      "current": 66.6,
       "min": 50.0,
       "ideal_min": 50.0,
       "ideal_max": 80.0,
@@ -306,9 +306,9 @@
     {
       "river": "Dhünn",
       "station": "Manfort",
-      "status": "too_low",
-      "label": "❌ Zu wenig Wasser",
-      "current": 39.4,
+      "status": "high",
+      "label": "⚠️ Hoher Pegel",
+      "current": 79.2,
       "min": 55.0,
       "ideal_min": 55.0,
       "ideal_max": 88.0,
@@ -466,9 +466,9 @@
     {
       "river": "Lenne",
       "station": "Altena",
-      "status": "high",
-      "label": "⚠️ Hoher Pegel",
-      "current": 52.3,
+      "status": "danger",
+      "label": "⛔ Gefährlich (Hochwasser)",
+      "current": 80.9,
       "min": 45.0,
       "ideal_min": 45.0,
       "ideal_max": 72.0,
@@ -486,9 +486,9 @@
     {
       "river": "Lenne",
       "station": "Kickenbach",
-      "status": "too_low",
-      "label": "❌ Zu wenig Wasser",
-      "current": 92.7,
+      "status": "high",
+      "label": "⚠️ Hoher Pegel",
+      "current": 119.0,
       "min": 110.0,
       "ideal_min": 110.0,
       "ideal_max": 176.0,
@@ -548,7 +548,7 @@
       "station": "Ottbergen",
       "status": "high",
       "label": "⚠️ Hoher Pegel",
-      "current": 136.6,
+      "current": 179.5,
       "min": 115.0,
       "ideal_min": 115.0,
       "ideal_max": 184.0,
@@ -628,7 +628,7 @@
       "station": "Meschede",
       "status": "too_low",
       "label": "❌ Zu wenig Wasser",
-      "current": 47.8,
+      "current": 67.5,
       "min": 80.0,
       "ideal_min": 80.0,
       "ideal_max": 128.0,
@@ -706,9 +706,9 @@
     {
       "river": "Sieg",
       "station": "Eitorf",
-      "status": "high",
-      "label": "⚠️ Hoher Pegel",
-      "current": 46.7,
+      "status": "danger",
+      "label": "⛔ Gefährlich (Hochwasser)",
+      "current": 118.7,
       "min": 30.0,
       "ideal_min": 30.0,
       "ideal_max": 55.0,
@@ -726,9 +726,9 @@
     {
       "river": "Sülz",
       "station": "Hoffnungsthal",
-      "status": "high",
-      "label": "⚠️ Hoher Pegel",
-      "current": 70.8,
+      "status": "danger",
+      "label": "⛔ Gefährlich (Hochwasser)",
+      "current": 135.7,
       "min": 60.0,
       "ideal_min": 60.0,
       "ideal_max": 96.0,
@@ -768,7 +768,7 @@
       "station": "Stephansohl",
       "status": "too_low",
       "label": "❌ Zu wenig Wasser",
-      "current": 19.3,
+      "current": 49.9,
       "min": 50.0,
       "ideal_min": 50.0,
       "ideal_max": 80.0,
@@ -808,7 +808,7 @@
       "station": "Friedrichsthal",
       "status": "danger",
       "label": "⛔ Gefährlich (Hochwasser)",
-      "current": 514.0,
+      "current": 530.0,
       "min": 55.0,
       "ideal_min": 55.0,
       "ideal_max": 88.0,
@@ -828,7 +828,7 @@
       "station": "Opladen",
       "status": "danger",
       "label": "⛔ Gefährlich (Hochwasser)",
-      "current": 74.6,
+      "current": 112.1,
       "min": 38.0,
       "ideal_min": 38.0,
       "ideal_max": 63.0,
