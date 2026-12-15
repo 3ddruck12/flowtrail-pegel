@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:05:16.342018+00:00",
+  "updated_at": "2026-12-15T13:06:25.566754+00:00",
   "rivers": [
     {
       "river": "Agger",
@@ -28,7 +28,7 @@
     {
       "river": "Bröl",
       "station_count": 1,
-      "best_status": "high",
+      "best_status": "too_low",
       "stations": [
         "Broeleck"
       ]
@@ -36,7 +36,7 @@
     {
       "river": "Dhünn",
       "station_count": 1,
-      "best_status": "high",
+      "best_status": "too_low",
       "stations": [
         "Manfort"
       ]
@@ -125,7 +125,7 @@
     {
       "river": "Nethe",
       "station_count": 1,
-      "best_status": "high",
+      "best_status": "danger",
       "stations": [
         "Ottbergen"
       ]
@@ -268,7 +268,7 @@
       "station": "Weine",
       "status": "high",
       "label": "⚠️ Hoher Pegel",
-      "current": 62.4,
+      "current": 65.1,
       "min": 55.0,
       "ideal_min": 55.0,
       "ideal_max": 88.0,
@@ -286,9 +286,9 @@
     {
       "river": "Bröl",
       "station": "Broeleck",
-      "status": "high",
-      "label": "⚠️ Hoher Pegel",
-      "current": 50.5,
+      "status": "too_low",
+      "label": "❌ Zu wenig Wasser",
+      "current": 46.0,
       "min": 50.0,
       "ideal_min": 50.0,
       "ideal_max": 80.0,
@@ -306,9 +306,9 @@
     {
       "river": "Dhünn",
       "station": "Manfort",
-      "status": "high",
-      "label": "⚠️ Hoher Pegel",
-      "current": 55.0,
+      "status": "too_low",
+      "label": "❌ Zu wenig Wasser",
+      "current": 51.4,
       "min": 55.0,
       "ideal_min": 55.0,
       "ideal_max": 88.0,
@@ -468,7 +468,7 @@
       "station": "Altena",
       "status": "danger",
       "label": "⛔ Gefährlich (Hochwasser)",
-      "current": 107.5,
+      "current": 116.1,
       "min": 45.0,
       "ideal_min": 45.0,
       "ideal_max": 72.0,
@@ -488,7 +488,7 @@
       "station": "Kickenbach",
       "status": "high",
       "label": "⚠️ Hoher Pegel",
-      "current": 139.0,
+      "current": 144.0,
       "min": 110.0,
       "ideal_min": 110.0,
       "ideal_max": 176.0,
@@ -546,9 +546,9 @@
     {
       "river": "Nethe",
       "station": "Ottbergen",
-      "status": "high",
-      "label": "⚠️ Hoher Pegel",
-      "current": 175.6,
+      "status": "danger",
+      "label": "⛔ Gefährlich (Hochwasser)",
+      "current": 189.4,
       "min": 115.0,
       "ideal_min": 115.0,
       "ideal_max": 184.0,
@@ -628,7 +628,7 @@
       "station": "Meschede",
       "status": "high",
       "label": "⚠️ Hoher Pegel",
-      "current": 98.5,
+      "current": 105.8,
       "min": 80.0,
       "ideal_min": 80.0,
       "ideal_max": 128.0,
@@ -708,7 +708,7 @@
       "station": "Eitorf",
       "status": "danger",
       "label": "⛔ Gefährlich (Hochwasser)",
-      "current": 140.0,
+      "current": 133.6,
       "min": 30.0,
       "ideal_min": 30.0,
       "ideal_max": 55.0,
@@ -728,7 +728,7 @@
       "station": "Hoffnungsthal",
       "status": "danger",
       "label": "⛔ Gefährlich (Hochwasser)",
-      "current": 105.4,
+      "current": 99.1,
       "min": 60.0,
       "ideal_min": 60.0,
       "ideal_max": 96.0,
@@ -768,7 +768,7 @@
       "station": "Stephansohl",
       "status": "too_low",
       "label": "❌ Zu wenig Wasser",
-      "current": 49.9,
+      "current": 49.6,
       "min": 50.0,
       "ideal_min": 50.0,
       "ideal_max": 80.0,
@@ -808,7 +808,7 @@
       "station": "Friedrichsthal",
       "status": "danger",
       "label": "⛔ Gefährlich (Hochwasser)",
-      "current": 538.0,
+      "current": 526.0,
       "min": 55.0,
       "ideal_min": 55.0,
       "ideal_max": 88.0,
@@ -828,7 +828,7 @@
       "station": "Opladen",
       "status": "danger",
       "label": "⛔ Gefährlich (Hochwasser)",
-      "current": 109.5,
+      "current": 110.0,
       "min": 38.0,
       "ideal_min": 38.0,
       "ideal_max": 63.0,
